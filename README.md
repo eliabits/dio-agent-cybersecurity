@@ -4,6 +4,8 @@
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
+O agente também ajuda a aprender segurança de aplicações (AppSec): analisa vulnerabilidades com base em evidências do código, explica riscos com responsabilidade e orienta correções seguras, sem deixar de ser um mentor geral de tecnologia.
+
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
 ---
@@ -57,8 +59,17 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Ensina análise AppSec baseada em evidências, avaliação de risco e correções seguras | "Analise este código e explique os riscos com evidências." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
+
+---
+
+## 🧪 Laboratório didático de análise de vulnerabilidades
+
+O arquivo `app.py` simula um sistema de login que usa SQLite. A vulnerabilidade de SQL Injection foi corrigida com consultas parametrizadas. O laboratório mantém intencionalmente outras falhas para fins educacionais, como uma credencial administrativa fixa e o armazenamento de senhas em texto puro.
+
+O código é exclusivamente para estudo em ambiente local e não deve ser utilizado em produção. O banco `usuarios.db` é gerado localmente quando o aplicativo é executado e está incluído no `.gitignore`.
 
 ---
 
@@ -120,8 +131,14 @@ dio-agent/
 ├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
 │   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
+│   └── knowledge/           Contexto da DIO e fundamentos de segurança
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
+│       └── security-basics.md
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   └── vulnerability-analysis/
+│       ├── README.md         Finalidade e processo da skill
+│       └── SKILL.md          Análise didática de vulnerabilidades
 └── docs/
     ├── glossary.md          Glossário de termos
     └── youcom-mcp.md        Como conectar a busca do You.com
